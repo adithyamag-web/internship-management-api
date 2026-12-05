@@ -1,0 +1,39 @@
+@baseUrl = http://localhost:3000
+
+### Health check
+GET {{baseUrl}}/
+
+### List internships (pagination)
+GET {{baseUrl}}/api/internships?page=1&limit=10
+
+### Get internship by ID
+GET {{baseUrl}}/api/internships/1
+
+### Create internship
+POST {{baseUrl}}/api/internships
+Content-Type: application/json
+
+{
+  "title": "Data Analyst Intern",
+  "company": "Analytics Lab",
+  "location": "Chennai",
+  "type": "Hybrid",
+  "description": "Support data cleaning and dashboard reporting.",
+  "applyUrl": "https://example.com/apply/data-analyst"
+}
+
+### Update internship
+PUT {{baseUrl}}/api/internships/1
+Content-Type: application/json
+
+{
+  "title": "Senior Frontend Intern",
+  "company": "Tech Solutions",
+  "location": "Chennai",
+  "type": "Remote",
+  "description": "Build and test accessible web interfaces.",
+  "applyUrl": "https://example.com/apply/frontend"
+}
+
+### Delete internship
+DELETE {{baseUrl}}/api/internships/1

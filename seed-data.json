@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Frontend Developer Intern",
+    "company": "Tech Solutions",
+    "location": "Chennai",
+    "type": "Remote",
+    "description": "Build responsive user interfaces using HTML, CSS and JavaScript.",
+    "applyUrl": "https://example.com/apply/frontend"
+  },
+  {
+    "title": "Python Developer Intern",
+    "company": "Code Works",
+    "location": "Bengaluru",
+    "type": "Hybrid",
+    "description": "Assist with Python programming, APIs and backend development.",
+    "applyUrl": "https://example.com/apply/python"
+  },
+  {
+    "title": "Web Development Intern",
+    "company": "Digital Hub",
+    "location": "Coimbatore",
+    "type": "On-site",
+    "description": "Create and maintain websites using modern web technologies.",
+    "applyUrl": "https://example.com/apply/web"
+  }
+]
